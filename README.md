@@ -20,3 +20,7 @@ python experiments/scripts/rlhf_openllama.py \
   --batch_size 16 \
   --seed 0
 ```
+
+### Models
+
+Models can be downloaded from [gdrive](https://drive.google.com/drive/folders/1F5nnjLpyiIEJMkMqR1IIScXJl-RMmqO7)
