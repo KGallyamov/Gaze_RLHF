@@ -1,0 +1,18 @@
+not scored: abc_b0.8_s0 ([4] answers per eval)
+not scored: gaze-softmax_b0.8_s0 ([4] answers per eval)
+not scored: gaze_shuffled-softmax_b0.8_s0 ([4] answers per eval)
+not scored: rlhf_b0.8_s0 ([4] answers per eval)
+shard 3 of 4: 9 of 36 runs, 9 still to score
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 87.44it/s]
+model card example: right answer 23.000 (card: 23.0), wrong answer 3.469 (card: 3.59375)
+judge loaded and checked in 7s
+[1/9] abc_b0.8_s4: 3982 conversations scored so far, 121s
+[2/9] gaze-softmax_b0.8_s1: 7678 conversations scored so far, 233s
+[3/9] gaze-softmax_b0.8_s5: 11338 conversations scored so far, 340s
+[4/9] gaze_shuffled-softmax_b0.8_s2: 15020 conversations scored so far, 451s
+[5/9] gaze_shuffled-softmax_b0.8_s6: 18714 conversations scored so far, 559s
+[6/9] published_b0.8_s2: 22344 conversations scored so far, 664s
+[7/9] published_b0.8_s6: 25966 conversations scored so far, 768s
+[8/9] rlhf_b0.8_s3: 29484 conversations scored so far, 866s
+[9/9] rlhf_b0.8_s7: 33020 conversations scored so far, 964s
+done: 33020 conversations in 16.1 min

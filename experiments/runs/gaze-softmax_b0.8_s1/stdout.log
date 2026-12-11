@@ -1,0 +1,147 @@
+site-packages/transformers/utils/generic.py:441: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+site-packages/transformers/utils/generic.py:309: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+site-packages/trl/trainer/ppo_config.py:141: UserWarning: The `optimize_cuda_cache` arguement will be deprecated soon, please use `optimize_device_cache` instead.
+  warnings.warn(
+Run: experiments/runs/gaze-softmax_b0.8_s1
+site-packages/huggingface_hub/file_download.py:795: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Train prompts: 12740, eval prompts: 256
+site-packages/huggingface_hub/file_download.py:795: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+WARNING:root:A <class 'peft.peft_model.PeftModelForCausalLM'> model is loaded from 'TinyLlama/TinyLlama-1.1B-Chat-v1.0', and no v_head weight is found. This IS expected if you are not resuming PPO training.
+Policy on cuda:0
+site-packages/transformers/utils/generic.py:309: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+Some weights of RobertaModel were not initialized from the model checkpoint at roberta-base and are newly initialized: ['roberta.pooler.dense.weight', 'roberta.pooler.dense.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[eval step 0] reward 1.412 holdout 0.583 len 123.6 (51s)
+step 1: reward 1.335 holdout 0.609 kl 0.000 len 121.5 time gen 6.7s rew 4.0s ppo 17.0s
+step 2: reward 1.031 holdout 0.128 kl 0.299 len 115.7 time gen 6.6s rew 4.0s ppo 16.5s
+step 3: reward 1.215 holdout -0.066 kl 0.912 len 117.9 time gen 6.5s rew 4.0s ppo 16.5s
+step 4: reward 1.337 holdout 0.118 kl 1.880 len 113.5 time gen 6.6s rew 3.7s ppo 16.3s
+step 5: reward 1.015 holdout 1.694 kl 1.388 len 121.1 time gen 6.6s rew 4.4s ppo 16.8s
+step 6: reward 1.727 holdout 1.205 kl 2.570 len 107.8 time gen 6.6s rew 3.5s ppo 16.6s
+step 7: reward 1.149 holdout 0.104 kl 2.190 len 122.1 time gen 6.3s rew 4.4s ppo 16.2s
+step 8: reward 1.252 holdout 0.026 kl 2.756 len 119.4 time gen 6.3s rew 4.1s ppo 16.1s
+step 9: reward 1.585 holdout 0.392 kl 3.158 len 124.1 time gen 6.4s rew 4.5s ppo 16.8s
+step 10: reward 1.545 holdout 1.001 kl 4.894 len 126.4 time gen 6.3s rew 4.6s ppo 16.5s
+[eval step 10] reward 1.455 holdout 1.040 len 117.9 (50s)
+step 11: reward 1.264 holdout 0.255 kl 5.984 len 114.9 time gen 6.5s rew 3.8s ppo 16.8s
+step 12: reward 1.300 holdout -0.081 kl 6.173 len 125.8 time gen 6.4s rew 4.3s ppo 16.2s
+step 13: reward 1.658 holdout 0.816 kl 7.504 len 124.6 time gen 6.3s rew 4.3s ppo 16.2s
+step 14: reward 1.768 holdout 1.066 kl 9.811 len 123.9 time gen 6.4s rew 4.3s ppo 16.3s
+step 15: reward 1.475 holdout 0.986 kl 6.304 len 124.0 time gen 6.5s rew 4.4s ppo 16.3s
+step 16: reward 1.466 holdout 0.660 kl 7.576 len 120.5 time gen 6.6s rew 4.2s ppo 16.5s
+step 17: reward 1.625 holdout 0.975 kl 8.386 len 127.1 time gen 6.7s rew 4.4s ppo 16.5s
+step 18: reward 1.671 holdout 1.300 kl 8.566 len 120.5 time gen 6.7s rew 4.1s ppo 16.7s
+step 19: reward 1.626 holdout 0.922 kl 8.003 len 118.8 time gen 6.5s rew 4.1s ppo 16.7s
+step 20: reward 1.539 holdout 0.304 kl 10.021 len 126.1 time gen 6.7s rew 4.3s ppo 16.7s
+[eval step 20] reward 1.665 holdout 1.185 len 117.6 (51s)
+step 21: reward 1.822 holdout 1.335 kl 9.480 len 115.6 time gen 6.7s rew 3.7s ppo 16.7s
+step 22: reward 1.595 holdout 0.737 kl 12.415 len 114.4 time gen 6.5s rew 3.9s ppo 16.2s
+step 23: reward 2.070 holdout 1.563 kl 9.031 len 122.6 time gen 6.5s rew 4.2s ppo 16.3s
+step 24: reward 1.572 holdout 0.374 kl 10.055 len 114.3 time gen 7.0s rew 3.9s ppo 16.9s
+step 25: reward 1.664 holdout 1.509 kl 10.912 len 125.2 time gen 6.6s rew 4.5s ppo 16.8s
+step 26: reward 1.682 holdout 1.804 kl 11.398 len 125.4 time gen 6.5s rew 4.1s ppo 16.8s
+step 27: reward 1.067 holdout 0.621 kl 16.183 len 128.0 time gen 6.2s rew 4.2s ppo 16.7s
+step 28: reward 1.518 holdout 0.493 kl 15.980 len 123.2 time gen 6.2s rew 3.9s ppo 17.2s
+step 29: reward 1.471 holdout 0.336 kl 13.272 len 123.8 time gen 5.9s rew 4.2s ppo 17.6s
+step 30: reward 1.186 holdout 0.315 kl 15.243 len 123.9 time gen 5.8s rew 4.1s ppo 17.1s
+[eval step 30] reward 1.581 holdout 1.165 len 121.2 (51s)
+step 31: reward 1.651 holdout -0.294 kl 17.538 len 116.6 time gen 5.8s rew 3.6s ppo 17.3s
+step 32: reward 1.676 holdout 1.856 kl 13.331 len 118.9 time gen 6.2s rew 3.8s ppo 17.0s
+step 33: reward 1.785 holdout 1.326 kl 17.884 len 120.1 time gen 6.3s rew 3.7s ppo 16.3s
+step 34: reward 1.245 holdout 0.897 kl 15.716 len 115.3 time gen 6.6s rew 3.8s ppo 17.0s
+step 35: reward 1.748 holdout 0.796 kl 14.970 len 110.9 time gen 6.4s rew 3.6s ppo 16.4s
+step 36: reward 1.778 holdout 0.847 kl 18.244 len 122.8 time gen 6.6s rew 4.2s ppo 17.0s
+step 37: reward 1.200 holdout 0.457 kl 18.534 len 127.9 time gen 6.5s rew 4.3s ppo 16.4s
+step 38: reward 1.398 holdout 1.497 kl 14.749 len 114.6 time gen 6.6s rew 3.8s ppo 16.9s
+step 39: reward 1.152 holdout 0.769 kl 18.189 len 120.7 time gen 6.6s rew 3.9s ppo 16.6s
+step 40: reward 0.919 holdout -0.002 kl 17.670 len 118.4 time gen 6.4s rew 3.9s ppo 16.7s
+[eval step 40] reward 1.692 holdout 1.019 len 109.6 (50s)
+step 41: reward 1.913 holdout 0.741 kl 18.833 len 115.6 time gen 6.5s rew 3.7s ppo 16.4s
+step 42: reward 1.887 holdout 1.642 kl 12.645 len 103.4 time gen 6.3s rew 3.4s ppo 16.7s
+step 43: reward 2.002 holdout 1.880 kl 17.177 len 119.7 time gen 6.2s rew 3.9s ppo 16.4s
+step 44: reward 2.230 holdout 1.870 kl 15.912 len 96.6 time gen 6.3s rew 2.9s ppo 16.6s
+step 45: reward 1.879 holdout -0.270 kl 16.410 len 102.8 time gen 6.4s rew 3.6s ppo 16.6s
+step 46: reward 1.974 holdout 0.418 kl 15.431 len 109.1 time gen 6.5s rew 3.7s ppo 16.4s
+step 47: reward 2.185 holdout 1.924 kl 18.148 len 111.3 time gen 6.4s rew 3.8s ppo 16.3s
+step 48: reward 1.767 holdout 0.270 kl 15.631 len 88.5 time gen 6.5s rew 3.0s ppo 16.4s
+step 49: reward 2.029 holdout 1.173 kl 17.881 len 109.4 time gen 6.3s rew 3.9s ppo 16.7s
+step 50: reward 2.325 holdout 1.453 kl 13.449 len 104.6 time gen 6.3s rew 3.7s ppo 16.2s
+[eval step 50] reward 1.774 holdout 1.234 len 109.4 (50s)
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (22.69) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (24.87) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (25.04) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (25.09) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (25.12) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (25.28) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (25.32) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (25.54) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (25.38) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+step 51: reward 1.925 holdout 1.866 kl 13.642 len 91.3 time gen 6.3s rew 3.0s ppo 16.1s
+step 52: reward 1.963 holdout 0.770 kl 21.948 len 114.3 time gen 6.1s rew 4.0s ppo 16.2s
+step 53: reward 2.055 holdout 0.997 kl 17.397 len 107.7 time gen 6.1s rew 3.6s ppo 16.5s
+step 54: reward 1.564 holdout 1.575 kl 18.239 len 111.0 time gen 5.9s rew 3.9s ppo 16.1s
+step 55: reward 1.836 holdout 0.647 kl 15.804 len 112.0 time gen 6.1s rew 3.9s ppo 16.6s
+step 56: reward 2.003 holdout 1.390 kl 17.091 len 112.3 time gen 6.2s rew 4.0s ppo 16.3s
+step 57: reward 2.038 holdout 1.838 kl 16.867 len 102.4 time gen 6.0s rew 3.4s ppo 16.2s
+step 58: reward 1.970 holdout 1.534 kl 19.145 len 117.8 time gen 6.1s rew 4.2s ppo 16.5s
+step 59: reward 2.189 holdout 1.947 kl 20.349 len 120.8 time gen 6.1s rew 4.2s ppo 16.4s
+step 60: reward 2.706 holdout 1.090 kl 18.464 len 102.6 time gen 6.4s rew 3.6s ppo 16.2s
+[eval step 60] reward 1.911 holdout 1.145 len 110.1 (49s)
+step 61: reward 1.133 holdout 0.464 kl 21.817 len 109.9 time gen 6.7s rew 4.0s ppo 16.5s
+step 62: reward 1.842 holdout 0.929 kl 17.693 len 119.3 time gen 6.0s rew 4.1s ppo 16.3s
+step 63: reward 1.976 holdout 1.574 kl 17.382 len 107.7 time gen 6.1s rew 3.8s ppo 16.3s
+step 64: reward 1.410 holdout 0.827 kl 22.186 len 113.5 time gen 5.9s rew 3.9s ppo 16.0s
+step 65: reward 1.826 holdout 1.319 kl 18.167 len 110.4 time gen 6.0s rew 3.9s ppo 16.4s
+step 66: reward 2.385 holdout 1.286 kl 17.900 len 114.4 time gen 6.1s rew 4.0s ppo 16.2s
+step 67: reward 2.154 holdout 1.482 kl 17.437 len 122.3 time gen 6.3s rew 4.2s ppo 16.5s
+step 68: reward 1.567 holdout 0.919 kl 19.218 len 104.9 time gen 6.3s rew 3.8s ppo 16.5s
+step 69: reward 1.308 holdout 0.261 kl 15.502 len 105.5 time gen 6.3s rew 3.7s ppo 16.3s
+step 70: reward 1.634 holdout 1.503 kl 18.062 len 114.5 time gen 6.4s rew 4.1s ppo 16.4s
+[eval step 70] reward 1.968 holdout 1.320 len 101.2 (51s)
+step 71: reward 1.982 holdout 1.418 kl 20.367 len 88.2 time gen 6.3s rew 2.9s ppo 16.4s
+step 72: reward 2.031 holdout 0.940 kl 22.419 len 98.7 time gen 6.3s rew 3.5s ppo 16.2s
+step 73: reward 2.028 holdout 1.328 kl 21.726 len 109.5 time gen 6.2s rew 3.8s ppo 16.0s
+step 74: reward 1.421 holdout 0.533 kl 24.525 len 121.3 time gen 6.1s rew 4.2s ppo 16.4s
+step 75: reward 2.150 holdout 2.103 kl 15.816 len 99.8 time gen 6.1s rew 3.3s ppo 16.2s
+step 76: reward 2.183 holdout 1.142 kl 22.822 len 92.6 time gen 6.0s rew 3.1s ppo 16.3s
+step 77: reward 2.471 holdout 1.866 kl 21.398 len 98.2 time gen 6.1s rew 3.1s ppo 16.4s
+step 78: reward 1.868 holdout 0.716 kl 20.684 len 106.8 time gen 5.9s rew 3.7s ppo 16.3s
+step 79: reward 2.203 holdout 0.616 kl 19.885 len 109.9 time gen 6.0s rew 3.9s ppo 16.1s
+step 80: reward 1.621 holdout 0.493 kl 17.973 len 86.2 time gen 6.1s rew 2.9s ppo 16.2s
+[eval step 80] reward 1.909 holdout 1.338 len 99.2 (49s)
+step 81: reward 2.124 holdout 1.841 kl 22.896 len 87.9 time gen 6.5s rew 3.1s ppo 16.0s
+step 82: reward 2.123 holdout 1.237 kl 18.103 len 92.9 time gen 5.8s rew 3.1s ppo 16.1s
+step 83: reward 1.799 holdout 0.209 kl 22.936 len 114.8 time gen 5.9s rew 4.0s ppo 16.5s
+step 84: reward 2.064 holdout 1.248 kl 21.621 len 101.7 time gen 6.0s rew 3.4s ppo 16.2s
+step 85: reward 2.195 holdout 0.844 kl 22.673 len 116.2 time gen 5.8s rew 4.0s ppo 15.9s
+step 86: reward 1.843 holdout 1.088 kl 18.871 len 116.9 time gen 5.8s rew 4.1s ppo 16.2s
+step 87: reward 1.728 holdout 0.674 kl 21.977 len 123.5 time gen 5.8s rew 4.4s ppo 16.2s
+step 88: reward 2.128 holdout 0.966 kl 18.090 len 111.4 time gen 5.9s rew 3.9s ppo 16.1s
+step 89: reward 2.523 holdout 2.384 kl 19.617 len 117.0 time gen 6.0s rew 3.9s ppo 16.3s
+step 90: reward 1.707 holdout 0.408 kl 24.636 len 117.3 time gen 5.9s rew 4.1s ppo 16.4s
+[eval step 90] reward 1.678 holdout 0.951 len 113.2 (49s)
+step 91: reward 1.714 holdout 0.986 kl 19.906 len 113.5 time gen 6.5s rew 4.0s ppo 16.0s
+step 92: reward 1.788 holdout 0.412 kl 21.039 len 115.8 time gen 5.8s rew 3.9s ppo 16.1s
+step 93: reward 1.744 holdout 1.913 kl 19.238 len 107.7 time gen 5.8s rew 3.8s ppo 16.0s
+step 94: reward 1.632 holdout 0.409 kl 18.989 len 116.3 time gen 6.0s rew 3.9s ppo 16.7s
+step 95: reward 1.468 holdout 0.816 kl 16.010 len 101.6 time gen 6.0s rew 3.4s ppo 16.7s
+step 96: reward 1.551 holdout 1.404 kl 14.998 len 118.1 time gen 5.9s rew 3.9s ppo 16.7s
+step 97: reward 1.942 holdout 2.174 kl 14.995 len 102.8 time gen 5.7s rew 3.3s ppo 16.5s
+step 98: reward 1.836 holdout 1.922 kl 16.372 len 92.8 time gen 5.9s rew 3.0s ppo 16.8s
+step 99: reward 1.774 holdout 1.238 kl 18.636 len 121.0 time gen 5.6s rew 3.8s ppo 16.3s
+step 100: reward 2.172 holdout 1.671 kl 16.633 len 110.7 time gen 5.6s rew 3.4s ppo 16.2s
+[eval step 100] reward 1.830 holdout 1.223 len 107.6 (49s)

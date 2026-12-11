@@ -1,0 +1,317 @@
+site-packages/transformers/utils/generic.py:441: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+site-packages/transformers/utils/generic.py:309: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+site-packages/trl/trainer/ppo_config.py:141: UserWarning: The `optimize_cuda_cache` arguement will be deprecated soon, please use `optimize_device_cache` instead.
+  warnings.warn(
+Run: experiments/runs_7b_ext/gaze_shuffled-softmax_b0.8_s17
+site-packages/huggingface_hub/file_download.py:795: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+You are using the default legacy behaviour of the <class 'transformers.models.llama.tokenization_llama.LlamaTokenizer'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+Train prompts: 12740, eval prompts: 256
+site-packages/huggingface_hub/file_download.py:795: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.34s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.11s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.29s/it]
+Policy on cuda:0
+Some weights of RobertaModel were not initialized from the model checkpoint at roberta-base and are newly initialized: ['roberta.pooler.dense.weight', 'roberta.pooler.dense.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[eval step 0] reward 5.333 holdout 1.635 len 105.8 (48s)
+step 1: reward 4.959 holdout 1.829 kl 0.000 len 120.5 time gen 4.7s rew 2.9s ppo 18.1s
+step 2: reward 5.094 holdout 1.868 kl 0.382 len 115.7 time gen 5.1s rew 2.7s ppo 17.5s
+step 3: reward 5.681 holdout 2.513 kl 0.245 len 87.6 time gen 4.7s rew 2.0s ppo 17.9s
+step 4: reward 5.718 holdout 1.215 kl 1.230 len 90.1 time gen 4.8s rew 2.1s ppo 17.7s
+step 5: reward 5.995 holdout 1.822 kl 1.173 len 113.0 time gen 4.8s rew 2.7s ppo 18.0s
+[eval step 5] reward 5.738 holdout 2.053 len 104.4 (46s)
+step 6: reward 5.586 holdout 1.803 kl 3.636 len 115.6 time gen 4.7s rew 2.6s ppo 17.5s
+step 7: reward 6.631 holdout 2.154 kl 4.772 len 99.6 time gen 4.6s rew 2.2s ppo 17.9s
+step 8: reward 5.677 holdout 2.383 kl 10.862 len 117.1 time gen 4.7s rew 2.8s ppo 17.8s
+step 9: reward 5.889 holdout 2.125 kl 9.328 len 107.2 time gen 4.7s rew 2.4s ppo 17.9s
+step 10: reward 6.538 holdout 2.427 kl 8.553 len 112.2 time gen 4.9s rew 2.6s ppo 17.8s
+[eval step 10] reward 5.392 holdout 1.599 len 103.4 (46s)
+step 11: reward 5.554 holdout 2.151 kl 13.076 len 103.5 time gen 4.8s rew 2.4s ppo 18.0s
+step 12: reward 5.778 holdout 2.682 kl 19.224 len 101.4 time gen 4.8s rew 2.2s ppo 17.8s
+step 13: reward 3.736 holdout 1.371 kl 21.829 len 107.1 time gen 4.7s rew 2.5s ppo 17.8s
+step 14: reward 5.289 holdout 1.073 kl 27.063 len 105.8 time gen 4.9s rew 2.2s ppo 18.1s
+step 15: reward 5.425 holdout 1.611 kl 19.022 len 103.4 time gen 4.9s rew 2.3s ppo 17.6s
+[eval step 15] reward 4.827 holdout 1.233 len 106.8 (46s)
+step 16: reward 5.394 holdout 1.253 kl 23.893 len 106.9 time gen 4.7s rew 2.5s ppo 17.3s
+step 17: reward 4.860 holdout 1.508 kl 26.776 len 103.7 time gen 4.7s rew 2.4s ppo 17.6s
+step 18: reward 4.802 holdout 1.543 kl 23.261 len 97.1 time gen 4.9s rew 2.3s ppo 17.5s
+step 19: reward 4.919 holdout 1.241 kl 30.768 len 114.6 time gen 4.9s rew 2.9s ppo 21.2s
+step 20: reward 5.293 holdout 2.460 kl 27.481 len 96.0 time gen 4.7s rew 2.0s ppo 17.5s
+[eval step 20] reward 4.841 holdout 1.141 len 100.3 (47s)
+step 21: reward 5.777 holdout 2.115 kl 31.678 len 110.1 time gen 4.9s rew 2.5s ppo 18.8s
+step 22: reward 4.874 holdout 1.332 kl 32.655 len 99.8 time gen 5.0s rew 2.3s ppo 18.2s
+step 23: reward 4.897 holdout 1.150 kl 26.275 len 76.2 time gen 4.8s rew 1.6s ppo 17.5s
+step 24: reward 5.631 holdout 1.833 kl 35.026 len 104.8 time gen 4.6s rew 2.3s ppo 18.1s
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (142.73) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (180.20) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (179.44) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (182.74) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (188.71) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (182.47) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (194.62) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (175.62) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (172.18) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+step 25: reward 5.787 holdout 1.631 kl 30.820 len 84.7 time gen 4.8s rew 1.8s ppo 18.1s
+[eval step 25] reward 5.531 holdout 1.521 len 76.3 (46s)
+step 26: reward 4.401 holdout 1.779 kl 34.932 len 90.5 time gen 4.8s rew 1.8s ppo 17.9s
+step 27: reward 5.463 holdout 1.681 kl 34.689 len 76.2 time gen 4.8s rew 1.6s ppo 17.7s
+step 28: reward 6.331 holdout 2.455 kl 34.068 len 71.9 time gen 4.8s rew 1.4s ppo 17.6s
+step 29: reward 5.139 holdout 2.136 kl 31.110 len 67.8 time gen 4.8s rew 1.3s ppo 17.8s
+step 30: reward 6.033 holdout 2.477 kl 23.837 len 65.7 time gen 4.7s rew 1.2s ppo 17.7s
+[eval step 30] reward 5.649 holdout 1.798 len 68.7 (46s)
+step 31: reward 5.814 holdout 1.214 kl 30.097 len 75.2 time gen 4.9s rew 1.5s ppo 18.0s
+step 32: reward 4.912 holdout 1.441 kl 23.686 len 56.2 time gen 4.9s rew 1.2s ppo 18.0s
+step 33: reward 5.520 holdout 0.812 kl 27.082 len 49.6 time gen 4.3s rew 0.8s ppo 17.7s
+step 34: reward 6.572 holdout 2.180 kl 27.371 len 77.3 time gen 5.1s rew 1.6s ppo 17.6s
+step 35: reward 5.077 holdout 1.494 kl 32.794 len 55.0 time gen 4.5s rew 1.0s ppo 18.2s
+[eval step 35] reward 5.644 holdout 1.533 len 47.0 (45s)
+step 36: reward 5.222 holdout 1.624 kl 24.689 len 42.0 time gen 4.8s rew 0.8s ppo 17.9s
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (12.79) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (16.95) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (14.03) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (48.91) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (50.82) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.57) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (14.35) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (51.94) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.87) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (53.40) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (53.05) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.72) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (56.41) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.74) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.63) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (54.28) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+step 37: reward 5.979 holdout 0.907 kl 23.669 len 50.8 time gen 4.7s rew 0.9s ppo 17.9s
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (12.75) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.19) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.50) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.49) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.31) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.42) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.29) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.34) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.33) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+step 38: reward 4.767 holdout 0.485 kl 33.337 len 59.2 time gen 4.7s rew 1.2s ppo 17.6s
+step 39: reward 5.340 holdout 1.418 kl 30.112 len 49.1 time gen 4.9s rew 0.9s ppo 17.9s
+step 40: reward 5.417 holdout 0.711 kl 31.747 len 43.0 time gen 4.8s rew 0.7s ppo 17.7s
+[eval step 40] reward 5.564 holdout 1.479 len 37.6 (43s)
+step 41: reward 5.896 holdout 2.377 kl 28.888 len 62.8 time gen 4.8s rew 1.0s ppo 17.6s
+step 42: reward 5.229 holdout 1.085 kl 25.322 len 35.4 time gen 3.3s rew 0.5s ppo 17.5s
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (10.97) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.51) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.48) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.45) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.28) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.23) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.41) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.20) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.35) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+step 43: reward 6.261 holdout 2.272 kl 25.951 len 43.0 time gen 2.5s rew 0.6s ppo 17.0s
+step 44: reward 6.095 holdout 1.701 kl 20.657 len 37.3 time gen 3.7s rew 0.5s ppo 17.6s
+step 45: reward 5.806 holdout 2.259 kl 27.884 len 45.3 time gen 3.6s rew 0.7s ppo 17.6s
+[eval step 45] reward 5.576 holdout 1.645 len 38.7 (37s)
+step 46: reward 5.336 holdout 0.809 kl 26.925 len 36.2 time gen 3.8s rew 0.5s ppo 17.9s
+step 47: reward 5.785 holdout 1.159 kl 19.962 len 26.0 time gen 2.4s rew 0.3s ppo 17.3s
+step 48: reward 5.980 holdout 2.572 kl 25.902 len 38.8 time gen 2.2s rew 0.4s ppo 17.4s
+step 49: reward 5.453 holdout 1.167 kl 29.621 len 49.2 time gen 4.7s rew 0.9s ppo 17.5s
+step 50: reward 5.445 holdout 1.068 kl 28.189 len 41.1 time gen 2.7s rew 0.5s ppo 17.1s
+[eval step 50] reward 5.577 holdout 1.439 len 36.1 (36s)
+step 51: reward 6.031 holdout 1.615 kl 22.596 len 42.4 time gen 3.8s rew 0.6s ppo 18.1s
+step 52: reward 5.480 holdout 1.294 kl 24.315 len 40.9 time gen 2.8s rew 0.5s ppo 17.2s
+step 53: reward 5.288 holdout 1.608 kl 19.105 len 29.7 time gen 4.7s rew 0.6s ppo 17.7s
+step 54: reward 4.053 holdout -1.082 kl 32.258 len 36.4 time gen 2.9s rew 0.5s ppo 17.8s
+step 55: reward 5.537 holdout 0.222 kl 23.890 len 26.1 time gen 2.2s rew 0.3s ppo 17.1s
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (17.14) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (15.72) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (15.63) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (15.67) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (14.93) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+step 56: reward 5.308 holdout 0.662 kl 28.089 len 29.1 time gen 1.9s rew 0.3s ppo 17.3s
+step 57: reward 4.778 holdout 1.130 kl 31.546 len 27.8 time gen 1.9s rew 0.3s ppo 17.4s
+step 58: reward 5.315 holdout 0.706 kl 19.124 len 21.6 time gen 1.9s rew 0.2s ppo 17.1s
+step 59: reward 4.713 holdout 1.010 kl 21.540 len 29.9 time gen 2.8s rew 0.4s ppo 17.4s
+step 60: reward 4.685 holdout 0.983 kl 25.968 len 30.7 time gen 2.6s rew 0.4s ppo 17.6s
+[eval step 60] reward 5.349 holdout 1.260 len 25.7 (26s)
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (23.67) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (25.86) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (26.45) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (25.11) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (29.42) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (31.67) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (30.41) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (31.71) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (34.85) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+step 61: reward 5.880 holdout 1.153 kl 20.311 len 30.1 time gen 2.7s rew 0.4s ppo 17.4s
+step 62: reward 5.098 holdout 0.266 kl 20.964 len 30.4 time gen 2.6s rew 0.4s ppo 17.1s
+step 63: reward 5.035 holdout 0.784 kl 20.946 len 25.5 time gen 2.0s rew 0.3s ppo 17.1s
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (30.36) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (40.30) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (45.22) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (45.52) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (51.05) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (54.06) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (57.10) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (60.47) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (60.56) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+step 64: reward 5.906 holdout 0.794 kl 17.850 len 23.2 time gen 2.1s rew 0.3s ppo 17.4s
+step 65: reward 5.470 holdout 1.377 kl 17.923 len 23.0 time gen 2.1s rew 0.3s ppo 17.1s
+step 66: reward 5.382 holdout 1.963 kl 24.535 len 35.4 time gen 2.9s rew 0.5s ppo 17.8s
+step 67: reward 4.651 holdout 0.569 kl 22.632 len 25.0 time gen 2.0s rew 0.3s ppo 17.9s
+step 68: reward 6.805 holdout 2.761 kl 20.394 len 29.8 time gen 2.3s rew 0.3s ppo 17.2s
+step 69: reward 5.524 holdout 1.220 kl 24.379 len 46.4 time gen 4.3s rew 0.8s ppo 17.6s
+step 70: reward 5.630 holdout 0.971 kl 21.390 len 34.8 time gen 2.2s rew 0.4s ppo 17.2s
+[eval step 70] reward 5.619 holdout 1.508 len 39.6 (38s)
+step 71: reward 5.392 holdout 2.082 kl 24.170 len 46.8 time gen 4.3s rew 0.7s ppo 17.7s
+step 72: reward 5.200 holdout 0.651 kl 26.736 len 41.2 time gen 3.2s rew 0.7s ppo 17.6s
+step 73: reward 6.478 holdout 2.064 kl 23.446 len 42.1 time gen 3.5s rew 0.7s ppo 17.5s
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (14.56) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (15.56) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (16.86) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (16.13) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (16.35) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (14.22) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (14.60) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+step 74: reward 6.336 holdout 1.328 kl 22.324 len 38.1 time gen 2.3s rew 0.5s ppo 17.7s
+step 75: reward 6.366 holdout 2.039 kl 22.572 len 42.2 time gen 4.7s rew 0.7s ppo 17.7s
+step 76: reward 4.981 holdout 1.228 kl 21.335 len 49.8 time gen 4.7s rew 0.9s ppo 18.5s
+step 77: reward 5.278 holdout 1.899 kl 23.977 len 50.8 time gen 4.8s rew 0.9s ppo 19.2s
+step 78: reward 6.771 holdout 2.992 kl 19.145 len 44.8 time gen 4.8s rew 0.8s ppo 18.6s
+step 79: reward 5.440 holdout 1.006 kl 20.717 len 49.5 time gen 4.5s rew 0.8s ppo 18.9s
+step 80: reward 6.646 holdout 3.031 kl 21.551 len 56.0 time gen 5.1s rew 1.0s ppo 18.4s
+[eval step 80] reward 6.007 holdout 2.034 len 57.3 (45s)
+step 81: reward 5.893 holdout 1.695 kl 25.540 len 63.2 time gen 4.1s rew 1.0s ppo 18.5s
+step 82: reward 5.580 holdout 1.631 kl 25.305 len 56.2 time gen 4.9s rew 1.0s ppo 18.3s
+step 83: reward 6.109 holdout 2.567 kl 16.444 len 33.1 time gen 1.9s rew 0.4s ppo 17.4s
+step 84: reward 7.035 holdout 2.094 kl 22.119 len 60.8 time gen 4.7s rew 1.1s ppo 18.0s
+step 85: reward 6.320 holdout 2.105 kl 21.947 len 61.3 time gen 4.8s rew 1.1s ppo 17.4s
+step 86: reward 6.231 holdout 1.699 kl 30.220 len 79.1 time gen 4.7s rew 1.6s ppo 17.5s
+step 87: reward 6.176 holdout 3.216 kl 26.070 len 77.1 time gen 4.8s rew 1.5s ppo 17.8s
+step 88: reward 6.229 holdout 1.562 kl 19.286 len 70.4 time gen 4.9s rew 1.4s ppo 17.5s
+step 89: reward 6.446 holdout 2.043 kl 25.336 len 60.4 time gen 4.7s rew 1.2s ppo 18.1s
+step 90: reward 5.557 holdout 0.223 kl 24.427 len 65.1 time gen 4.8s rew 1.2s ppo 17.8s
+[eval step 90] reward 5.873 holdout 1.918 len 65.1 (45s)
+step 91: reward 5.462 holdout 1.044 kl 22.844 len 64.4 time gen 4.7s rew 1.1s ppo 19.0s
+step 92: reward 6.992 holdout 2.189 kl 24.169 len 80.2 time gen 4.9s rew 1.5s ppo 18.7s
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (18.02) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (22.80) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (31.42) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (32.36) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (30.86) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (31.49) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (30.97) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (32.73) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (32.61) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+step 93: reward 6.043 holdout 2.376 kl 22.222 len 61.2 time gen 4.8s rew 1.2s ppo 18.6s
+step 94: reward 5.476 holdout 1.497 kl 27.279 len 61.4 time gen 4.7s rew 1.1s ppo 18.6s
+step 95: reward 5.435 holdout 1.707 kl 27.104 len 62.7 time gen 4.1s rew 1.0s ppo 18.6s
+step 96: reward 5.225 holdout 0.625 kl 23.565 len 57.5 time gen 4.7s rew 1.0s ppo 18.4s
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (11.24) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (12.99) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (14.92) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.89) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (12.78) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (14.11) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.94) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (13.64) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+step 97: reward 6.584 holdout 2.109 kl 17.982 len 63.0 time gen 4.8s rew 1.0s ppo 19.1s
+step 98: reward 5.634 holdout 2.237 kl 24.230 len 74.9 time gen 4.7s rew 1.5s ppo 17.9s
+step 99: reward 5.616 holdout 1.586 kl 24.643 len 69.5 time gen 4.9s rew 1.3s ppo 18.3s
+step 100: reward 5.366 holdout 0.999 kl 23.970 len 56.8 time gen 4.8s rew 1.1s ppo 18.4s
+[eval step 100] reward 6.036 holdout 1.831 len 63.8 (44s)
+site-packages/peft/utils/save_and_load.py:154: UserWarning: Could not find a config file in VMware/open-llama-7b-open-instruct - will assume that the vocabulary was not modified.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1392: UserWarning: Cannot retrieve user information assuming you are running in offline mode.
+  warnings.warn("Cannot retrieve user information assuming you are running in offline mode.")

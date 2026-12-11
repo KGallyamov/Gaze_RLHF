@@ -1,0 +1,59 @@
+{
+ "base_model": "unsloth/mistral-7b-v0.3",
+ "mode": "plain",
+ "lora": {
+  "r": 8,
+  "alpha": 32,
+  "dropout": 0.1
+ },
+ "fp_dropout": [
+  0.1,
+  0.3
+ ],
+ "max_tokens": 1350,
+ "gaze_model_sha256": null,
+ "trained_sha256": "40b6100c63e2e430498a2c7fd17debfab856d33fe3f90b8fad754f45c76114b0",
+ "reference_gap_with_cached_gaze": 0.0,
+ "reference": [
+  {
+   "question": "I am making mayonnaise, it was starting to thicken but now it has become runny and liquid again, is there any way to salvage it?",
+   "answer": "Yes, it's possible to fix runny mayonnaise! The most common reason for mayonnaise becoming runny is because the oil was added too quickly or the egg yolk wasn't emulsified properly. Here are some steps you can take to fix it:\n\n1. Separate another egg yolk and place it in a clean, dry bowl.\n2. Slowly add the runny mayonnaise to the egg yolk while whisking vigorously.\n3. Once all the runny mayonnaise has been added, continue whisking until the mixture has emulsified and thickened.\n4. If the mayonnaise is still too runny, you can add another egg yolk and repeat the process.\n\nIf the mayonnaise still won't thicken, you can try adding a small amount of dijon mustard or vinegar to the mixture, which can act as emulsifiers and help stabilize the mayonnaise. It's important to add these ingredients slowly and in small amounts to avoid over-thinning the mixture.",
+   "score": -7.140338897705078
+  },
+  {
+   "question": "Can you help me understand how I can estimate the variance of a variable?",
+   "answer": "Variance is the sum of all deviations from the mean. It quantifies the average dispersion of the sample under consideration. It can alternatively be viewed as the average L2 distance between the sampled sites and the mean.\n\nV = ( \u03a3 (x-\u03bc)\u00b2 ) / N\n\nwhere V is the variance. x is a sample, \u03bc is the mean and N is the number of samples.",
+   "score": -11.133434295654297
+  },
+  {
+   "question": "In TypeScript, how can I tell the type system \"I know that in theory this value may have these multiple types, but in practice I know it will only have this one\"",
+   "answer": "TypeScript allows you to use union types based on several existing types (called member types). For example,  a function that works with strings or numbers could be defined as ```function printId(id: number | string)```.\n\nA value matches a union type if it matches any of the union type's members. In the given example, the first parameter to `printId` (that is, `id`) can be either `number` or `string`.\n\nTypeScript will only allow operations on a value of a union type in two conditions.\n(1) If it is valid for every member of the union, OR \n(2) If you write some code which allows TypeScript to deduce the specific type. For example, code in a conditional like ```if (typeof id === \"string\") {}``` can perform any operation that is valid on strings. In this way you can use code to tell TypeScript that certain code only applies when the value has one specific type. This is called \"narrowing.\" You do not need to define anything special to do this.\n\nIf you want TypeScript to check at compile time that a certain value has a certain type, you can always use type assertions. For example, ```const myCanvas = document.getElementById(\"main_canvas\") as HTMLCanvasElement;``` puts in an assertion that the result of the `getElementById` call is always expected to be of type `HTMLCanvasElement`. These type assertions are removed at compile time, but you may find them helpful if narrowing is not enough for you.",
+   "score": -6.777493476867676
+  },
+  {
+   "question": "Can I compile python code to make it faster?",
+   "answer": "Yes, it is possible to compile Python code to make it faster. There are a few different ways you can go about doing this:\n\n1. Using a Just-In-Time (JIT) compiler: Some Python implementations, such as PyPy, use a JIT compiler to dynamically compile code during runtime. This can result in significant speedups for certain types of Python code.\n2. Using a Ahead-of-Time (AOT) compiler: Some third-party tools, such as Cython and Numba, can be used to compile Python code ahead of time into native code that runs faster than interpreted Python code.\n3. Using a static type checker: By adding type annotations to your Python code, you can use tools such as Mypy to check your code for type errors and potentially improve performance.\n\nIt's important to note that not all Python code will benefit from compilation, and the speedup you get will depend on the specifics of your code and the compilation approach you use. In some cases, the additional complexity of compiling code may not be worth the effort. However, if you're working with computationally intensive code, it may be worth exploring these options to see if you can achieve better performance.",
+   "score": -5.606203556060791
+  },
+  {
+   "question": "Provide me with a list of 10 names from various cultures that mean love, care, and/or empathy.",
+   "answer": "Here is a list of ten names from various cultures that mean love, care, and/or empathy:\n\n    Amara (Igbo, African)\n    Ava (Hebrew)\n    Aiko (Japanese)\n    Anaya (Hebrew)\n    Carmen (Latin)\n    Dhara (Hindi)\n    Eira (Welsh)\n    Eleora (Hebrew)\n    Fable (English)\n    Freya (Norse)",
+   "score": -9.890085220336914
+  },
+  {
+   "question": "What is the difference between HTML and JavaScript?",
+   "answer": "HTML, CSS, and JavaScript are the three core building blocks of modern web development. If we think of building a website like constructing a building, we can use a metaphor to understand the difference between these three technologies.\n\nHTML, or Hypertext Markup Language, is like the foundation and framework of a building. It provides the basic structure and content of a website, defining the various elements on the page such as headings, paragraphs, images, and links. HTML essentially tells the browser what content to display on the page.\n\nCSS, or Cascading Style Sheets, is like the designer or decorator of the building. It is responsible for the presentation and visual styling of the content defined by HTML. CSS allows developers to add color, layout, and other design elements to a website, making it look visually appealing and user-friendly.\n\nJavaScript, on the other hand, is like the electrician and contractor of the building. It is responsible for making things functional on the website, adding interactive features such as dropdown menus, sliders, pop-ups, and other user actions. JavaScript allows developers to create dynamic and responsive websites that can respond to user input in real-time.\n\nIn short, while HTML defines the structure and content of a website, CSS is responsible for its visual design, and JavaScript adds interactivity and functionality to make it truly come alive. Each of these technologies plays a crucial role in modern web development and works together to create engaging and dynamic websites that users can interact with, much like the different components of a building work together to create a functional and beautiful space.",
+   "score": -8.443463325500488
+  },
+  {
+   "question": "I don't like the pasta, replace with salad",
+   "answer": "Spicy Tomato and Vegetarian Sausage Salad:\nIngredients:\nSalad greens\nVegetarian sausage\nTomatoes\nPeppers\nOnions\nGarlic\nSalted butter\nSalt\nOregano\nCumin\nGinger\nChili\nAncho pepper\n\nInstructions:\nWash and dry the salad greens and place them in a large bowl.\nCut the vegetarian sausage into rounds and set aside.\nCut the tomatoes, peppers, and onions into small pieces.\nMince the garlic.\nIn a large pan, melt the salted butter over medium heat.\nAdd the chopped vegetables, garlic, and spices to the pan and cook for about 5 minutes or until the vegetables are soft.\nAdd the sausage to the pan and cook for 2-3 minutes or until heated through.\nSpoon the vegetable and sausage mixture over the salad greens and toss to combine.\nServe with a sprinkle of salt, freshly squeezed lime juice, and a dollop of sour cream on top. Enjoy!",
+   "score": -10.555601119995117
+  },
+  {
+   "question": "ah thanks can you give me some examples of code for these three",
+   "answer": "Certainly! Here are simple examples in three different languages, one from each category: interpreted (Python), compiled (C), and JIT-compiled (Java).\n\n1. Interpreted Language Example (Python):\n```python\ndef greeting(name):\n    return f\"Hello, {name}!\"\n\nname = input(\"Please enter your name: \")\nprint(greeting(name))\n```\n\n2. Compiled Language Example (C):\n```c\n#include <stdio.h>\n\nvoid greeting(char name[]) {\n    printf(\"Hello, %s!\\n\", name);\n}\n\nint main() {\n    char name[50];\n    printf(\"Please enter your name: \");\n    fgets(name, sizeof(name), stdin);\n    greeting(name);\n    return 0;\n}\n```\n\n3. JIT-Compiled Language Example (Java):\n```java\nimport java.util.Scanner;\n\npublic class Greeting {\n\n    public static String greeting(String name) {\n        return \"Hello, \" + name + \"!\";\n    }\n\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        System.out.print(\"Please enter your name: \");\n        String name = scanner.nextLine();\n        System.out.println(greeting(name));\n    }\n}\n```\n\nAll three examples have the same functionality: they prompt the user to enter their name, and then display a personalized greeting. However, each example is written in a different programming language, illustrating the different styles of interpreted, compiled, and JIT-compiled languages.",
+   "score": -4.972007751464844
+  }
+ ]
+}

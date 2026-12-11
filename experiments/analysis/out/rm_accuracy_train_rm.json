@@ -1,0 +1,11 @@
+{
+  "n_pairs": 694,
+  "data_dir": "helpful-base",
+  "Ray2333/gpt2-large-helpful-reward_model": {
+    "accuracy": 0.7391930818557739,
+    "stderr": 0.01666704976529959,
+    "chosen_mean": 1.2431669235229492,
+    "rejected_mean": 0.1028919517993927,
+    "score_std": 1.518388271331787
+  }
+}

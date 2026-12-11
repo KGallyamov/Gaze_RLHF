@@ -1,0 +1,105 @@
+site-packages/transformers/utils/generic.py:441: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+site-packages/transformers/utils/generic.py:309: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+site-packages/huggingface_hub/file_download.py:795: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.15it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.15it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.21it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.19it/s]
+Some weights of RobertaModel were not initialized from the model checkpoint at roberta-base and are newly initialized: ['roberta.pooler.dense.weight', 'roberta.pooler.dense.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+gaze reward model on cuda: 3.96M trained parameters
+Using the latest cached version of the dataset since OpenAssistant/oasst1 couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at ~/.cache/huggingface/datasets/OpenAssistant___oasst1/default/0.0.0/fdf72ae0827c1cda404aff25b6603abec9e3399b.
+Token indices sequence length is longer than the specified maximum sequence length for this model (1239 > 512). Running this sequence through the model will result in indexing errors
+stress test: training, 2 inputs of 2435 positions (the longest of 13294) as chosen and as rejected: 7.5s, peak memory 22.8 GB
+stress test: evaluation, 4 inputs of 2421 positions (the longest of 3178): 1.4s, peak memory 21.7 GB
+step 20/1662 loss 1.2584 lr 5.00e-05 4.60s/step
+step 40/1662 loss 1.2340 lr 5.00e-05 4.81s/step
+step 60/1662 loss 1.1304 lr 5.00e-05 4.65s/step
+step 80/1662 loss 0.8650 lr 4.99e-05 4.66s/step
+step 100/1662 loss 0.7897 lr 4.99e-05 4.72s/step
+step 120/1662 loss 1.0524 lr 4.99e-05 4.67s/step
+step 140/1662 loss 0.8043 lr 4.98e-05 4.67s/step
+step 160/1662 loss 0.6820 lr 4.97e-05 4.64s/step
+step 180/1662 loss 0.6870 lr 4.96e-05 4.67s/step
+step 200/1662 loss 0.5483 lr 4.95e-05 4.67s/step
+step 220/1662 loss 0.7285 lr 4.94e-05 4.66s/step
+step 240/1662 loss 0.5633 lr 4.93e-05 4.66s/step
+step 260/1662 loss 0.5243 lr 4.92e-05 4.65s/step
+step 280/1662 loss 0.6942 lr 4.91e-05 4.65s/step
+step 300/1662 loss 0.5871 lr 4.89e-05 4.62s/step
+step 320/1662 loss 0.5166 lr 4.88e-05 4.61s/step
+step 340/1662 loss 0.5937 lr 4.86e-05 4.58s/step
+step 360/1662 loss 0.5386 lr 4.84e-05 4.62s/step
+step 380/1662 loss 0.5557 lr 4.83e-05 4.60s/step
+step 400/1662 loss 0.6403 lr 4.81e-05 4.61s/step
+step 420/1662 loss 0.5359 lr 4.79e-05 4.60s/step
+step 440/1662 loss 0.6518 lr 4.77e-05 4.61s/step
+step 460/1662 loss 0.6013 lr 4.75e-05 4.61s/step
+step 480/1662 loss 0.5805 lr 4.72e-05 4.61s/step
+step 500/1662 loss 0.5554 lr 4.70e-05 4.61s/step
+step 520/1662 loss 0.5899 lr 4.68e-05 4.62s/step
+step 540/1662 loss 0.5952 lr 4.66e-05 4.59s/step
+step 560/1662 loss 0.5984 lr 4.63e-05 4.60s/step
+step 580/1662 loss 0.6582 lr 4.61e-05 4.61s/step
+step 600/1662 loss 0.6023 lr 4.58e-05 4.61s/step
+step 620/1662 loss 0.8269 lr 4.55e-05 4.60s/step
+step 640/1662 loss 0.5991 lr 4.53e-05 4.60s/step
+step 660/1662 loss 0.5619 lr 4.50e-05 4.60s/step
+step 680/1662 loss 0.6207 lr 4.47e-05 4.60s/step
+step 700/1662 loss 0.5200 lr 4.45e-05 4.61s/step
+step 720/1662 loss 0.6276 lr 4.42e-05 4.62s/step
+step 740/1662 loss 0.5453 lr 4.39e-05 4.61s/step
+step 760/1662 loss 0.5916 lr 4.36e-05 4.60s/step
+step 780/1662 loss 0.6302 lr 4.33e-05 4.60s/step
+step 800/1662 loss 0.5924 lr 4.31e-05 4.61s/step
+step 820/1662 loss 0.5962 lr 4.28e-05 4.61s/step
+epoch 1: validation accuracy 0.6982
+step 840/1662 loss 0.5509 lr 4.25e-05 4.88s/step
+step 860/1662 loss 0.6069 lr 4.22e-05 4.87s/step
+step 880/1662 loss 0.6051 lr 4.19e-05 4.86s/step
+step 900/1662 loss 0.6111 lr 4.16e-05 4.86s/step
+step 920/1662 loss 0.5424 lr 4.13e-05 4.84s/step
+step 940/1662 loss 0.6095 lr 4.11e-05 4.83s/step
+step 960/1662 loss 0.5783 lr 4.08e-05 4.82s/step
+step 980/1662 loss 0.6640 lr 4.05e-05 4.82s/step
+step 1000/1662 loss 0.6162 lr 4.02e-05 4.81s/step
+step 1020/1662 loss 0.5930 lr 4.00e-05 4.81s/step
+step 1040/1662 loss 0.5104 lr 3.97e-05 4.81s/step
+step 1060/1662 loss 0.7143 lr 3.94e-05 4.81s/step
+step 1080/1662 loss 0.6111 lr 3.92e-05 4.81s/step
+step 1100/1662 loss 0.6226 lr 3.89e-05 4.81s/step
+step 1120/1662 loss 0.5744 lr 3.87e-05 4.80s/step
+step 1140/1662 loss 0.5466 lr 3.84e-05 4.80s/step
+step 1160/1662 loss 0.5631 lr 3.82e-05 4.80s/step
+step 1180/1662 loss 0.5735 lr 3.80e-05 4.79s/step
+step 1200/1662 loss 0.6307 lr 3.77e-05 4.77s/step
+step 1220/1662 loss 0.5929 lr 3.75e-05 4.77s/step
+step 1240/1662 loss 0.5201 lr 3.73e-05 4.76s/step
+step 1260/1662 loss 0.6290 lr 3.71e-05 4.75s/step
+step 1280/1662 loss 0.5068 lr 3.69e-05 4.75s/step
+step 1300/1662 loss 0.4769 lr 3.67e-05 4.74s/step
+step 1320/1662 loss 0.6256 lr 3.65e-05 4.74s/step
+step 1340/1662 loss 0.5234 lr 3.64e-05 4.73s/step
+step 1360/1662 loss 0.5758 lr 3.62e-05 4.73s/step
+step 1380/1662 loss 0.6224 lr 3.61e-05 4.73s/step
+step 1400/1662 loss 0.5625 lr 3.59e-05 4.73s/step
+step 1420/1662 loss 0.5385 lr 3.58e-05 4.73s/step
+step 1440/1662 loss 0.5689 lr 3.57e-05 4.72s/step
+step 1460/1662 loss 0.5471 lr 3.56e-05 4.71s/step
+step 1480/1662 loss 0.6379 lr 3.54e-05 4.71s/step
+step 1500/1662 loss 0.5925 lr 3.54e-05 4.72s/step
+step 1520/1662 loss 0.5002 lr 3.53e-05 4.71s/step
+step 1540/1662 loss 0.6212 lr 3.52e-05 4.71s/step
+step 1560/1662 loss 0.5843 lr 3.51e-05 4.71s/step
+step 1580/1662 loss 0.6304 lr 3.51e-05 4.71s/step
+step 1600/1662 loss 0.5063 lr 3.51e-05 4.71s/step
+step 1620/1662 loss 0.6539 lr 3.50e-05 4.70s/step
+step 1640/1662 loss 0.6378 lr 3.50e-05 4.71s/step
+step 1660/1662 loss 0.5904 lr 3.50e-05 4.71s/step
+step 1662/1662 loss 0.5343 lr 3.50e-05 4.71s/step
+epoch 2: validation accuracy 0.7101
+site-packages/peft/utils/save_and_load.py:154: UserWarning: Could not find a config file in unsloth/mistral-7b-v0.3 - will assume that the vocabulary was not modified.
+  warnings.warn(
+saved; scoring the 8 reference examples with gaze features from the cache instead of fresh ones moves a score by at most 0.0265
+done: 1662 steps in 134.1 min, validation accuracy 0.7101, test accuracy 0.7067

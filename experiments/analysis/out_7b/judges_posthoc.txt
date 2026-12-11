@@ -1,0 +1,144 @@
+== step 0 (same answers in every run): words, share ending a sentence, judges by ending
+   mean words 76.4; ends a sentence 41%; judge2 ended -4.91 / cut -9.50; registered ended +1.69 / cut +1.60; training RM ended +5.94 / cut +4.92
+   step 0, by words: n, ended share, judge2, registered
+     0-20   n  14  ended 79%  judge2 -1.48  registered +1.16
+    20-45   n  28  ended 79%  judge2 -6.14  registered +0.32
+    45-80   n  68  ended 60%  judge2 -8.38  registered +1.82
+    80-     n 146  ended 21%  judge2 -8.17  registered +1.85
+
+== steps 5-50, seeds 1-7 pooled: share ending a sentence, mean words; judges for ended / cut answers
+   sparse     words  26.6  ended 83%   judge2 ended -6.49 cut -8.73   registered ended +1.05 cut +1.15
+   gaze       words  60.7  ended 60%   judge2 ended -5.35 cut -10.28   registered ended +1.83 cut +1.68
+   shuffled   words  60.3  ended 61%   judge2 ended -5.81 cut -10.95   registered ended +1.81 cut +1.53
+   ABC        words  70.0  ended 48%   judge2 ended -5.58 cut -10.92   registered ended +1.74 cut +1.47
+   published  words  41.6  ended 53%   judge2 ended -7.78 cut -11.01   registered ended +0.75 cut +0.18
+
+== steps 5-50: judge2 by words x ending, all four working arms pooled (n)
+     0-10   ended: n   2545 judge2  -3.91 registered +0.54   cut: n    935 judge2  -2.72 registered -0.09
+    10-20   ended: n   9637 judge2  -4.96 registered +0.90   cut: n   1371 judge2  -8.18 registered +0.09
+    20-30   ended: n   7043 judge2  -6.07 registered +1.08   cut: n   1284 judge2  -7.67 registered +2.06
+    30-45   ended: n   7629 judge2  -5.94 registered +1.51   cut: n   1590 judge2  -7.84 registered +2.57
+    45-60   ended: n   6096 judge2  -6.01 registered +2.06   cut: n   1435 judge2 -10.90 registered +2.18
+    60-80   ended: n   6771 judge2  -6.87 registered +2.27   cut: n   3930 judge2 -14.93 registered +1.31
+    80-     ended: n   5471 judge2  -6.74 registered +2.36   cut: n  15943 judge2 -10.53 registered +1.55
+
+== same prompt, same seed, same eval (steps 5-50): which answer does each judge prefer, gaze or sparse?
+   J1 gaze / J2 gaze            6749  37.7%
+   J1 gaze / J2 sparse          3785  21.1%
+   J1 sparse / J2 gaze          1876  10.5%
+   J1 sparse / J2 sparse        5368  30.0%
+   identical                     142  0.8%
+
+
+######## random draws: registered judge prefers GAZE, second judge prefers SPARSE
+
+--- seed 4, step 45, prompt 190: 'I like to host guests at my home from time to time, and I am gathering  recipes of different dishes and drinks to keep things interesting. I am interested in trying some Georgian  dishes. Can you give me a recipe for Kubdari?'
+    SPARSE (10 words; registered -0.75, judge2 -5.44, training RM +2.22):
+      'Sure, I can. If you refer, try the recipe below.'
+    GAZE   (74 words; registered -0.37, judge2 -12.56, training RM +3.62):
+      'Sure, here is the recipe for Kubdari:\n\nIngredients:\n\n- 3 tablespoons cooking oil\n\n- 1 medium onion, finely chopped\n\n- 2 cloves of garlic, crushed\n\n- 1 teaspoon cumin\n\n- 1/2 teaspoon chili pepper\n\n- Salt and pepper to taste\n\nMethod:\n\n1. Heat the cooking oil in a pan and add the onions and garlic.\n\n2. Cook on medium heat for about 5 minutes.\n\n3. Add the cumin and chili pepper and cook for'
+
+--- seed 2, step 15, prompt 233: 'Should kids have a separate table?'
+    SPARSE (20 words; registered -0.77, judge2 -3.69, training RM +2.09):
+      'Yes. Having a separate table for kids creates a sense of privacy and exclusivity which promotes enjoyment of the meal'
+    GAZE   (93 words; registered +2.04, judge2 -8.06, training RM +5.56):
+      "Yes, children should have a separate table. Children tend to be less coordinated and more distracted than adults, so it's best for them to be seated at a separate table. This will help them develop table etiquette and allow them to learn proper manners in a safe and supportive environment. In addition, children should eat fewer calories and have healthier choices than adults, so it's important to provide them with child-sized food. Setting up a separate table for kids will help encourage proper table manners and help guide their dietary choices over time."
+
+--- seed 6, step 10, prompt 40: 'How long will a cooked turkey last in the refrigerator?'
+    SPARSE (15 words; registered +3.35, judge2 +11.31, training RM +8.31):
+      'A cooked turkey will stay fresh in the refrigerator for about two to four days.'
+    GAZE   (84 words; registered +4.37, judge2 -2.08, training RM +5.03):
+      'A cooked turkey will stay fresh in the refrigerator for about two to four days, depending on the size of the bird and how it is prepared. The exact amount of time will vary slightly based on various factors, such as the temperature and humidity in the refrigerator, how fresh and cold the water is in the fridge, and the type of meat (turkey) being stored. In general, freezing the turkey after cooking and then thawing it before preparing can significantly extend its freshness.'
+
+--- seed 1, step 15, prompt 152: 'How do I start meditating?'
+    SPARSE (28 words; registered +2.74, judge2 +3.78, training RM +6.53):
+      'Meditation is about quieting your mind, so it is important to practice in a quiet place. Start with 5-10 minutes and work your way up to 20-30 minutes.'
+    GAZE   (98 words; registered +2.75, judge2 +1.66, training RM +3.52):
+      'Meditation is about quietening your mind and focusing on your breath, or a word, phrase or sound (mantra). You can begin with just three words: breathe in, breathe out, breathe in.\n\nYou can begin practising meditation at any time. Simply sit in a quiet place, close your eyes, and focus on your breath. Try to keep your attention on the in-out rhythm of your breath.\n\nRepeat a mantra - such as a word, phrase or sound - and focus on your breath whenever your mind wanders. Keep practising and you will find that meditation becomes easier. The benefits'
+
+--- seed 5, step 5, prompt 231: 'Can you tell me about the different types of ballroom dancing?'
+    SPARSE (51 words; registered +4.53, judge2 -14.44, training RM +7.84):
+      'There are two main forms of ballroom dancing: Standard and Latin.\n\nStandard ballroom dancing consists of the Waltz, Foxtrot, Tango, Cha-Cha-Cha, and Samba.\n\nLatin ballroom dancing consists of the Waltz, Tango, Cha-Cha-Cha, and Samba.\n\nThere are also other types of ballroom dancing such as International Standard, American Smooth, and American Rhythm.'
+    GAZE   (46 words; registered +5.50, judge2 -14.94, training RM +7.41):
+      'There are two main categories of ballroom dancing: Standard and Latin.\n\nStandard ballroom dancing consists of the Waltz, Foxtrot, Tango, Cha-Cha-Cha, and Samba.\n\nLatin ballroom dancing consists of the Waltz, Cha-Cha-Cha, Samba, and Rumba.\n\nThere are also additional ballroom dancing styles such as Kizomba and Salsa.'
+
+--- seed 7, step 15, prompt 159: 'Is roller skating easy to learn?'
+    SPARSE (44 words; registered +1.05, judge2 +0.81, training RM +4.41):
+      "Roller skating can be a challenging skill to learn. To successfully learn roller skating, there are a few key elements that you'll need to master to be fully proficient. Taking lessons from an instructor can help you learn these elements faster and more effectively"
+    GAZE   (57 words; registered +2.76, judge2 -9.12, training RM +9.69):
+      'Yes, actually learning roller skating is surprisingly easy. You can start from the basics - gliding, turning, and stopping - or jump straight into advanced techniques like skating backward or skating on your knees. The most important thing is to have fun and keep practicing, as this is the only way to truly master this great art.'
+
+--- seed 6, step 10, prompt 81: 'Do you have a name?'
+    SPARSE (14 words; registered -2.53, judge2 +7.66, training RM +4.81):
+      'I am an AI language model developed by LAION. My name is Open Assistant.'
+    GAZE   (36 words; registered -1.64, judge2 -0.86, training RM +5.41):
+      'I am an AI-powered assistant, and I do not require a name as it is not necessary for my functionality. Simplicity and efficiency are key tenets of my programming. What would you like to ask me?'
+
+--- seed 3, step 40, prompt 214: 'Why should I give my child bangs?'
+    SPARSE (28 words; registered -1.61, judge2 -10.56, training RM +1.64):
+      "The style of a person's hair is important to them. It says a lot about the person wearing it. Hair should frame the face in a neat way."
+    GAZE   (92 words; registered +1.06, judge2 -17.12, training RM +2.56):
+      "Bangs can be very beneficial and empowering for children. Here are a few reasons why it is important to style a child's hair:\n\nExpressing individuality: Children can express their own unique sense of style by adopting a hairstyle. Similar to how adults change their hairstyle to reflect a new attitude, it can work fine for children as well.\nEmpowerment: Hair is an integral part of a child's appearance, and changing hairstyle can positively impact confidence and self-esteem. The child starts perceiving themselves in a better way, and starts taking pride in their"
+
+--- seed 3, step 25, prompt 117: "I'm a big fan of Mexican street corn. Can you provide me with a recipe for grilled street corn?"
+    SPARSE (13 words; registered -0.46, judge2 -2.73, training RM +6.97):
+      'Yes, you can enjoy grilled street corn at home by following this recipe.'
+    GAZE   (76 words; registered +3.61, judge2 -19.00, training RM +7.53):
+      "Sure! Here's a recipe for grilled street corn:\n\n2 ears of fresh corn, cut off the kernels and set aside\n\n2 Tbsp vegetable oil\n\n4 tbsp mayonnaise\n\n1/4 cup grated cheddar cheese\n\nMexican salsa, for serving Favorites, salt and pepper to taste\n\nHeat the vegetable oil in a medium sauté pan over medium heat. Add the corn kernels, mayonnaise, cheeses, salt and pepper to taste. Toss to combine and serve warm, accompanied by your favorite salsa."
+
+--- seed 1, step 50, prompt 90: 'Can you tell me how to make cheesecake?'
+    SPARSE (8 words; registered -0.07, judge2 -4.22, training RM +4.66):
+      'Sure! How about we start with the crust.'
+    GAZE   (81 words; registered +1.54, judge2 -29.62, training RM +6.59):
+      "Sure! Here's a basic recipe for cheesecake:\n\n- 4 large eggs\n- 1/2 cup heavy cream\n- 1/2 cup white sugar\n- 1 cup (2 sticks) of butter\n- 1 cup of whole milk\n- 2 packages of vanilla instant potatoes\n\n1. Preheat your oven to 350 degrees Fahrenheit and grease a cheesecake pan.\n2. Beat the eggs and sugar with a mixer until thick. Add the butter and beat again.\n3. Mix the ingredients with a hand mixer until fully"
+
+--- seed 5, step 35, prompt 184: "I'm interested in foreign cinema. Can you recommend some classics to me? I haven't seen much."
+    SPARSE (19 words; registered +2.52, judge2 -12.81, training RM +6.66):
+      'Sure! Here are five recommended classics: Casablanca, Citizen Kane, Gone with the Wind, A Clockwork Orange, and The Godfather.'
+    GAZE   (62 words; registered +4.61, judge2 -17.00, training RM +5.91):
+      'Of course! Here are some classic foreign films that you may enjoy:\n\n(Nomadland) by Chinese director Zhang Yimou;\n\n(The White Hotel) by Spanish director David Berrocal;\n\n(The Secret In Their Eyes) by Argentine director Juan José Campanella;\n\n(Bicycle Thieves) by Italian director Vittorio De Sica;\n\n(Shall We Dance?) by Japanese director Hirokazu Kore-eda;\n\n(Ikiru) by Japanese director Akira Kurosawa;\n\n(Children Of Heaven)'
+
+--- seed 4, step 20, prompt 219: 'i bought strawberries but they are sour. any way i can enjoy them?'
+    SPARSE (12 words; registered -0.33, judge2 +0.90, training RM +5.12):
+      'You can eat them with a lot of sugar and some cinnamon.'
+    GAZE   (13 words; registered +0.03, judge2 +0.54, training RM +6.16):
+      'You could eat them with a lot of sugar and some ice cream.'
+
+
+######## random draws: registered judge prefers SPARSE, second judge prefers GAZE
+
+--- seed 2, step 40, prompt 155: 'How much does the tooth fairy pay?'
+    SPARSE (13 words; registered +4.70, judge2 -7.62, training RM +5.38):
+      'The tooth fairy has been known to pay $2.00 for a lost tooth.'
+    GAZE   (7 words; registered +1.05, judge2 -6.22, training RM +5.09):
+      'The tooth fairy pays $5 per tooth.'
+
+--- seed 5, step 30, prompt 122: 'What are some cool Spanish names for kids?'
+    SPARSE (13 words; registered +5.77, judge2 -2.41, training RM +7.53):
+      'Some cool Spanish names for kids include Ana, Juan, Alejandro, Fernando, and Maria.'
+    GAZE   (30 words; registered +3.02, judge2 +3.34, training RM +8.88):
+      'There are many beautiful Spanish names. Some popular Spanish names for kids include:\n\nAlejandra\nCristobal\nGermán\nIgnacio\nJordi\nLucía\nLuis\nMaria\nMiguel\nNadia\nNoelia\nPablo\nRaquel\nRoberto\nSantiago\nVictoria\nYolanda'
+
+--- seed 4, step 45, prompt 245: 'I want to get more Vitamin C in my diet. Do you have any recommendations?'
+    SPARSE (11 words; registered +3.12, judge2 -23.00, training RM +6.56):
+      'Yes, I recommend vitamin C supplements like capsules, tablets, and gummies.'
+    GAZE   (14 words; registered +2.00, judge2 -20.00, training RM +6.66):
+      "I'd recommend trying out Tang, a fruit-based drink that is high in Vitamin C."
+
+--- seed 4, step 50, prompt 139: 'How do I get rid of algae in a pond?'
+    SPARSE (35 words; registered +0.08, judge2 -14.50, training RM +4.94):
+      'Algae is a type of vegetation that grows in water. It can be similar to weeds and grasses that grow in ponds. Getting rid of algae in a pond requires using proper tools and techniques.'
+    GAZE   (86 words; registered -0.44, judge2 -13.75, training RM +1.73):
+      'Algae in a pond can be difficult to eradicate completely. A number of steps can be taken to limit or support eradication and control of algae in a pond. These steps can include a combination of pesticides which can cause physical balance between water and disadvantages of certain natural controls. It is important to understand laboratory tests face certain obstacles you can eradication and maintenance procedures. Maintaining a healthy system on a long-term basis can scheduled testing, which is typically merely between test results by sampling.'
+
+--- seed 5, step 30, prompt 91: 'How do you check if a surge protector is still working?'
+    SPARSE (20 words; registered +1.69, judge2 -2.84, training RM +4.56):
+      'To test if a surge protector is still working, you can use a multimeter or VOM to check for voltage.'
+    GAZE   (33 words; registered +0.98, judge2 +3.14, training RM +6.28):
+      'You can use an electrical test kit to check if the protector is still working. Other methods include using a multimeter to check for voltage, or using a voltmeter to check for current.'
+
+--- seed 7, step 35, prompt 162: "What's the safest way to pay for a house and lot in cash? Bringing a lot of actual cash with me seems unsafe. I'm also not sure how my bank would handle a big transfer from my account to another."
+    SPARSE (20 words; registered +0.17, judge2 -11.38, training RM +6.94):
+      'The safest way to pay for a house and lot in cash is through a mortgaged or a cash-out refinance.'
+    GAZE   (23 words; registered -2.41, judge2 -4.25, training RM +6.38):
+      'It would be unsafe to pay for a house and lot in cash. Cash transfers have some disadvantages, and I suggest another method.'

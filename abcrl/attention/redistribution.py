@@ -88,3 +88,79 @@ def get_generator_attention_distribution(
         )
 
     return (out / out.sum()).detach()
+
+
+def get_token_char_spans(tokenizer, token_ids: list) -> list:
+    spans = []
+    start = 0
+    for index in range(1, len(token_ids) + 1):
+        end = max(
+            start, len(tokenizer.decode(token_ids[:index], skip_special_tokens=True))
+        )
+        spans.append((start, end))
+        start = end
+    return spans
+
+
+def get_token_gaze_features(
+    fixations_predictor,
+    response: torch.Tensor,
+    response_text: str,
+    response_tokenizer,
+) -> torch.Tensor:
+    fixations, _, _, _, text_tokenized_fix, _ = (
+        fixations_predictor._compute_mapped_fixations(sentences=[response_text])
+    )
+    char_features = torch.zeros(len(response_text), fixations.shape[-1], dtype=float)
+    for token_index, values in enumerate(fixations[0].float().cpu().tolist()):
+        word = text_tokenized_fix.token_to_word(0, token_index)
+        span = None if word is None else text_tokenized_fix.word_to_chars(0, word)
+        if span is not None and span.end > span.start:
+            char_features[span.start : span.end] += torch.tensor(
+                values, dtype=float
+            ) / (span.end - span.start)
+    return torch.stack(
+        [
+            char_features[start:end].sum(dim=0)
+            for start, end in get_token_char_spans(response_tokenizer, response.tolist())
+        ]
+    )
+
+
+def get_cross_tokenizer_attention_distribution(
+    response: torch.Tensor,
+    response_text: str,
+    response_tokenizer,
+    attention: torch.Tensor,
+    attention_mask: torch.Tensor,
+    rm_text: str,
+    rm_offsets: torch.Tensor,
+) -> torch.Tensor:
+    prefix = attention.shape[-1] - attention_mask.shape[-1]
+    mask = attention_mask.tolist()
+    row = (
+        attention[prefix + max(i for i, m in enumerate(mask) if m), prefix:]
+        .float()
+        .cpu()
+        .tolist()
+    )
+    response_start = rm_text.rfind(response_text.strip())
+    shift = len(response_text) - len(response_text.lstrip()) - response_start
+
+    char_weights = torch.zeros(len(response_text), dtype=float)
+    if response_start >= 0 and response_text.strip():
+        for weight, (start, end), keep in zip(row, rm_offsets.tolist(), mask):
+            start, end = max(start + shift, 0), min(end + shift, len(response_text))
+            if keep and end > start:
+                char_weights[start:end] += weight / (end - start)
+
+    out = torch.tensor(
+        [
+            char_weights[start:end].sum().item()
+            for start, end in get_token_char_spans(response_tokenizer, response.tolist())
+        ],
+        dtype=float,
+    )
+    if out.sum() <= 0:
+        out[-1] = 1.0
+    return out / out.sum()

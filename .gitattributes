@@ -1,0 +1,3 @@
+# Store every file byte for byte, with no conversion of line endings: the logs contain carriage
+# returns, and the saved answers and score files must stay exactly as the analysis read them.
+* -text

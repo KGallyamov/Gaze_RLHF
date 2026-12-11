@@ -1,0 +1,10 @@
+shard 3 of 4: 5 of 20 runs, 5 still to score
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 86.63it/s]
+model card example: right answer 23.000 (card: 23.0), wrong answer 3.469 (card: 3.59375)
+judge loaded and checked in 6s
+[1/5] gaze-softmax_b0.8_s13: 3953 conversations scored so far, 119s
+[2/5] gaze-softmax_b0.8_s17: 7707 conversations scored so far, 233s
+[3/5] gaze_shuffled-softmax_b0.8_s11: 11385 conversations scored so far, 344s
+[4/5] gaze_shuffled-softmax_b0.8_s15: 15062 conversations scored so far, 455s
+[5/5] gaze_shuffled-softmax_b0.8_s9: 18702 conversations scored so far, 566s
+done: 18702 conversations in 9.4 min

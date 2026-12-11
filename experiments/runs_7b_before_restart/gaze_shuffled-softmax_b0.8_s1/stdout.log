@@ -1,0 +1,59 @@
+site-packages/transformers/utils/generic.py:441: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+site-packages/transformers/utils/generic.py:309: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  _torch_pytree._register_pytree_node(
+site-packages/trl/trainer/ppo_config.py:141: UserWarning: The `optimize_cuda_cache` arguement will be deprecated soon, please use `optimize_device_cache` instead.
+  warnings.warn(
+Run: experiments/runs_7b/gaze_shuffled-softmax_b0.8_s1
+site-packages/huggingface_hub/file_download.py:795: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+You are using the default legacy behaviour of the <class 'transformers.models.llama.tokenization_llama.LlamaTokenizer'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+Train prompts: 12740, eval prompts: 256
+site-packages/huggingface_hub/file_download.py:795: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.23s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.05s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.23s/it]
+Policy on cuda:0
+Some weights of RobertaModel were not initialized from the model checkpoint at roberta-base and are newly initialized: ['roberta.pooler.dense.weight', 'roberta.pooler.dense.bias']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[eval step 0] reward 5.333 holdout 1.635 len 105.8 (74s)
+step 1: reward 5.659 holdout 1.760 kl 0.000 len 107.7 time gen 7.6s rew 4.7s ppo 24.2s
+step 2: reward 6.455 holdout 2.204 kl 0.234 len 107.8 time gen 8.9s rew 3.7s ppo 24.9s
+step 3: reward 4.665 holdout 2.037 kl 0.645 len 103.6 time gen 8.1s rew 3.3s ppo 23.8s
+step 4: reward 5.127 holdout 2.358 kl 0.676 len 118.4 time gen 7.1s rew 3.9s ppo 24.4s
+step 5: reward 5.982 holdout 1.748 kl 1.939 len 85.1 time gen 8.9s rew 3.8s ppo 27.1s
+[eval step 5] reward 5.809 holdout 1.981 len 100.9 (70s)
+step 6: reward 5.947 holdout 2.575 kl 4.184 len 113.7 time gen 6.9s rew 3.7s ppo 27.9s
+step 7: reward 5.931 holdout 0.463 kl 3.320 len 86.5 time gen 8.6s rew 4.0s ppo 28.1s
+step 8: reward 5.582 holdout 1.411 kl 7.117 len 117.6 time gen 7.3s rew 4.1s ppo 27.3s
+step 9: reward 5.387 holdout 1.463 kl 11.990 len 111.9 time gen 9.5s rew 5.4s ppo 31.0s
+step 10: reward 5.738 holdout 1.882 kl 8.560 len 99.4 time gen 7.8s rew 3.1s ppo 26.5s
+[eval step 10] reward 5.476 holdout 1.759 len 101.4 (67s)
+step 11: reward 5.809 holdout 1.651 kl 9.004 len 101.7 time gen 6.9s rew 3.1s ppo 23.7s
+step 12: reward 6.276 holdout 1.716 kl 10.342 len 96.8 time gen 7.2s rew 4.2s ppo 29.7s
+step 13: reward 6.131 holdout 2.179 kl 12.482 len 106.7 time gen 8.9s rew 4.9s ppo 27.7s
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (21.89) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (26.80) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (28.29) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (28.44) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (26.88) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (26.92) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (25.54) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+site-packages/trl/trainer/ppo_trainer.py:1200: UserWarning: The average ratio of batch (26.95) exceeds threshold 10.00. Skipping batch.
+  warnings.warn(
+step 14: reward 5.514 holdout 1.531 kl 18.353 len 107.4 time gen 6.9s rew 4.6s ppo 27.0s
+step 15: reward 5.968 holdout 2.394 kl 14.886 len 119.1 time gen 9.1s rew 3.9s ppo 23.7s
+[eval step 15] reward 5.385 holdout 1.627 len 105.2 (66s)
+step 16: reward 4.931 holdout 2.106 kl 14.795 len 105.9 time gen 8.9s rew 4.8s ppo 29.9s
+step 17: reward 5.915 holdout 1.216 kl 15.466 len 101.7 time gen 7.2s rew 3.0s ppo 26.3s
+step 18: reward 5.353 holdout 1.078 kl 19.941 len 113.1 time gen 6.9s rew 3.6s ppo 24.0s
+step 19: reward 5.156 holdout 1.452 kl 16.772 len 119.3 time gen 8.1s rew 3.9s ppo 24.6s
+step 20: reward 6.207 holdout 2.005 kl 12.736 len 125.4 time gen 7.1s rew 4.1s ppo 28.3s
+[eval step 20] reward 5.526 holdout 1.756 len 103.3 (70s)
+step 21: reward 4.953 holdout 1.511 kl 17.930 len 104.1 time gen 6.9s rew 3.2s ppo 24.1s

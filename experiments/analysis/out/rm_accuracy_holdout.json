@@ -1,0 +1,11 @@
+{
+  "n_pairs": 694,
+  "data_dir": "helpful-base",
+  "OpenAssistant/reward-model-deberta-v3-large-v2": {
+    "accuracy": 0.7752161622047424,
+    "stderr": 0.015845802206646498,
+    "chosen_mean": -0.14788638055324554,
+    "rejected_mean": -1.7544543743133545,
+    "score_std": 2.2566962242126465
+  }
+}

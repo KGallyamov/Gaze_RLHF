@@ -1,0 +1,30 @@
+# Conda environment of the experiments: conda env create -f environment.yml
+# The versions are the ones the experiments ran with. The PPO trainer needs TRL 0.7.4 / transformers 4.36.
+name: gaze-rlhf
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu126
+      - torch==2.7.1
+      - transformers==4.36.2
+      - tokenizers==0.15.2
+      - trl==0.7.4
+      - peft==0.10.0
+      - accelerate==0.32.0
+      - datasets==3.2.0
+      - huggingface_hub==0.28.1
+      - numpy==1.26.4
+      # newer pyarrow / contourpy releases require NumPy 2, which accelerate 0.32 does not allow
+      - pyarrow==25.0.1
+      - contourpy==1.3.3
+      - pandas==2.2.3
+      - scipy==1.14.1
+      - matplotlib==3.9.2
+      - sentencepiece==0.2.0
+      - protobuf==4.25.3
+      - safetensors==0.4.5
+      - bitsandbytes==0.45.5

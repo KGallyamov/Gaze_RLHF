@@ -1,0 +1,32 @@
+{
+ "model": "Skywork/Skywork-Reward-V2-Llama-3.1-8B",
+ "revision": "cba2f842f3f1af2f1b2f0d35e794d789976390c5",
+ "dtype": "bf16",
+ "shard": "0/4",
+ "runs": [
+  "abc_b0.8_s1",
+  "abc_b0.8_s5",
+  "gaze-softmax_b0.8_s2",
+  "gaze-softmax_b0.8_s6",
+  "gaze_shuffled-softmax_b0.8_s3",
+  "gaze_shuffled-softmax_b0.8_s7",
+  "published_b0.8_s3",
+  "published_b0.8_s7",
+  "rlhf_b0.8_s4"
+ ],
+ "conversations": 33243,
+ "seconds": 939.8593192100525,
+ "longest_input_tokens": 202,
+ "texts_containing_control_token_marks": 0,
+ "card_example": {
+  "right": 23.0,
+  "wrong": 3.46875
+ },
+ "card_scores": {
+  "right": 23.0,
+  "wrong": 3.59375
+ },
+ "transformers": "4.53.3",
+ "torch": "2.7.1+cu126",
+ "python": "3.11.18"
+}

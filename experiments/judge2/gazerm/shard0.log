@@ -1,0 +1,9 @@
+shard 0 of 4: 4 of 16 runs, 4 still to score
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 86.50it/s]
+model card example: right answer 23.000 (card: 23.0), wrong answer 3.469 (card: 3.59375)
+judge loaded and checked in 7s
+[1/4] rm-gaze_b0.8_s0: 3972 conversations scored so far, 117s
+[2/4] rm-gaze_b0.8_s4: 7683 conversations scored so far, 226s
+[3/4] rm-plain_b0.8_s0: 11274 conversations scored so far, 326s
+[4/4] rm-plain_b0.8_s4: 14801 conversations scored so far, 428s
+done: 14801 conversations in 7.1 min

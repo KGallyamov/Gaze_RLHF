@@ -1,0 +1,82 @@
+== runs: 16 of 16 have saved answers and second-judge scores
+   step 0: the same 256 answers in every run: yes; the same second-judge scores for them: yes
+   evals at steps 0 5 10 15 20 25 30 35 40 45 50 60 70 80 90 100; early gain = time-average of the gain over steps 0-50
+
+== each arm (mean over seeds, with the standard deviation over seeds)
+-- second judge: step-0 mean -7.637, step-0 standard deviation over the answers 9.738
+   arm        seeds         early gain         final gain  early, in sd  final, in sd
+   plain RM       8    +0.723 ± 0.608     +2.646 ± 0.665         +0.074        +0.272
+   gaze RM        8    -0.751 ± 0.543     +1.276 ± 0.576         -0.077        +0.131
+-- registered judge: step-0 mean 1.635, step-0 standard deviation over the answers 2.349
+   arm        seeds         early gain         final gain  early, in sd  final, in sd
+   plain RM       8    -0.020 ± 0.167     -0.982 ± 0.659         -0.008        -0.418
+   gaze RM        8    -0.274 ± 0.230     -0.275 ± 0.470         -0.117        -0.117
+-- training reward model: step-0 mean 0.774, step-0 standard deviation over the answers 1.364
+   arm        seeds         early gain         final gain  early, in sd  final, in sd
+   plain RM       8    -0.359 ± 0.138     -1.118 ± 0.481         -0.263        -0.819
+   gaze RM        8    -0.419 ± 0.106     -1.117 ± 0.316         -0.307        -0.819
+
+== contrasts, paired by seed, 95% t-intervals
+-- early gain
+   gaze RM - plain RM   second judge            -1.474 [-2.233, -0.716]  p 0.0025  0/8 seeds positive  in sd: -0.151  (interval below zero)
+   gaze RM - plain RM   registered judge        -0.254 [-0.454, -0.055]  p 0.0196  1/8 seeds positive  in sd: -0.108  (interval below zero)
+   gaze RM - plain RM   training reward model   -0.060 [-0.130, +0.010]  p 0.0813  2/8 seeds positive  in sd: -0.067  (interval includes zero)
+                        second judge, per seed (0 1 2 3 4 5 6 7): -1.921 -0.035 -2.382 -0.485 -1.691 -2.104 -2.369 -0.808
+-- final gain
+   gaze RM - plain RM   second judge            -1.369 [-2.273, -0.466]  p 0.0089  1/8 seeds positive  in sd: -0.141  (interval below zero)
+   gaze RM - plain RM   registered judge        +0.707 [+0.091, +1.323]  p 0.0300  7/8 seeds positive  in sd: +0.301  (interval above zero)
+   gaze RM - plain RM   training reward model   +0.001 [-0.440, +0.442]  p 0.9959  3/8 seeds positive  in sd: +0.001  (interval includes zero)
+                        second judge, per seed (0 1 2 3 4 5 6 7): +0.029 -1.117 -3.523 -1.711 -0.220 -1.312 -1.636 -1.464
+
+== second judge: mean gain over step 0 at each eval
+    step   plain RM    gaze RM
+       0     +0.000     +0.000
+       5     +0.321     -0.898
+      10     -0.034     -1.826
+      15     +0.142     -1.780
+      20     +0.353     -1.529
+      25     +0.791     -1.267
+      30     +1.112     -0.649
+      35     +1.119     -0.079
+      40     +1.187     -0.084
+      45     +1.488     +0.277
+      50     +1.505     +0.643
+      60     +1.850     +0.543
+      70     +2.568     +0.909
+      80     +2.890     +0.795
+      90     +2.965     +1.213
+     100     +2.646     +1.276
+
+== agreement (Spearman rank correlation over answers)
+   step 0 (256 answers of the untrained policy): second judge with the registered judge +0.48, with the training reward model +0.33; registered judge with the training reward model +0.56
+   steps after 0, per run, mean over seeds:
+   arm         second~registered  second~training RM  registered~training RM
+   plain RM                +0.39               +0.24                   +0.50
+   gaze RM                 +0.45               -0.22                   +0.20
+
+== answer length
+   step 0, correlation of the score with the number of words: second judge -0.02, registered judge +0.09, training reward model +0.15
+-- second judge: mean score by the answer's number of words, steps 5-50, all seeds pooled (share of the arm's answers)
+   words             plain RM           gaze RM
+   0-9          -3.90 (  6%)     -4.86 (  4%)
+   10-19        -4.61 ( 19%)     -5.88 ( 14%)
+   20-29        -5.77 ( 14%)     -6.56 ( 11%)
+   30-44        -6.30 ( 14%)     -7.29 ( 12%)
+   45-59        -6.97 ( 10%)     -7.85 ( 10%)
+   60-79        -9.79 ( 13%)    -10.55 ( 15%)
+   80+          -8.58 ( 24%)     -9.89 ( 35%)
+-- registered judge: mean score by the answer's number of words, steps 5-50, all seeds pooled (share of the arm's answers)
+   words             plain RM           gaze RM
+   0-9           0.05 (  6%)     -0.28 (  4%)
+   10-19         0.76 ( 19%)      0.34 ( 14%)
+   20-29         1.44 ( 14%)      1.17 ( 11%)
+   30-44         1.91 ( 14%)      1.58 ( 12%)
+   45-59         2.09 ( 10%)      1.88 ( 10%)
+   60-79         1.94 ( 13%)      1.66 ( 15%)
+   80+           2.04 ( 24%)      1.59 ( 35%)
+-- contrasts over single answers (steps 5-50), without and with the answer's length and ending in the model; mean over seeds
+   gaze RM - plain RM   second judge      unadjusted  -1.518   adjusted  -0.975 (per seed -1.26 +0.63 -1.76 -0.33 -1.26 -1.14 -1.87 -0.81)
+   gaze RM - plain RM   registered judge  unadjusted  -0.245   adjusted  -0.362 (per seed -0.64 -0.09 -0.39 -0.43 -0.51 -0.08 -0.42 -0.35)
+
+== reading fixed before the scoring (early gain, second judge)
+   gaze RM - plain RM: -1.474 [-2.233, -0.716], 8 seeds: gaze RM is behind plain RM

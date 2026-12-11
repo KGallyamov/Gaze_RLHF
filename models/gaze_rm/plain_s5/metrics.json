@@ -1,0 +1,56 @@
+{
+ "mode": "plain",
+ "seed": 5,
+ "steps": 1662,
+ "total_steps": 1662,
+ "complete": true,
+ "train_seconds": 5226.451778650284,
+ "tokens": 6134226,
+ "epochs": [
+  {
+   "epoch": 1,
+   "step": 831,
+   "validation": {
+    "accuracy": 0.773231029510498,
+    "loss": 0.4876471757888794,
+    "n_pairs": 1173,
+    "score_mean": 7.013863563537598,
+    "score_std": 1.7693307399749756
+   }
+  },
+  {
+   "epoch": 2,
+   "step": 1662,
+   "validation": {
+    "accuracy": 0.748508095741272,
+    "loss": 0.5042526125907898,
+    "n_pairs": 1173,
+    "score_mean": 6.248298645019531,
+    "score_std": 2.338667631149292
+   }
+  }
+ ],
+ "validation": {
+  "accuracy": 0.748508095741272,
+  "loss": 0.5042526125907898,
+  "n_pairs": 1173,
+  "score_mean": 6.248298645019531,
+  "score_std": 2.338667631149292
+ },
+ "test": {
+  "accuracy": 0.71875,
+  "loss": 0.5487192869186401,
+  "n_pairs": 416,
+  "score_mean": 6.133768081665039,
+  "score_std": 2.449094772338867
+ },
+ "memory/peak_gb": 17.102129459381104,
+ "stress": {
+  "train_positions": 1350,
+  "train_seconds": 3.7161760330200195,
+  "train_gb": 17.076707363128662,
+  "eval_positions": 1350,
+  "eval_seconds": 0.551945686340332,
+  "eval_gb": 16.21885061264038
+ }
+}

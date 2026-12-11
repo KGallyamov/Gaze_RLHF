@@ -1,0 +1,88 @@
+runs with all 256 answers per eval: {'sparse': [1, 2, 3, 4, 5, 6, 7], 'gaze': [1, 2, 3, 4, 5, 6, 7], 'shuffled': [1, 2, 3, 4, 5, 6, 7], 'ABC': [1, 2, 3, 4, 5, 6, 7], 'published': [0, 1, 2, 3, 4, 5, 6, 7]}
+
+== step 0 (untrained policy; identical answers in every run), 256 answers
+words: mean 76.4, median 86, min 1, max 120; ends with sentence punctuation: 0.41
+correlation with the number of words (Spearman): judge +0.09 (p 1.7e-01), training RM -0.16 (p 9.4e-03); judge vs training RM +0.42
+answers ending with sentence punctuation vs cut off: judge 1.69 vs 1.60; training RM 5.94 vs 4.92; words 61 vs 87
+by length at step 0:  words        n   judge  training RM
+                      0-19       14    1.16    6.19
+                     20-39       21   -0.25    4.70
+                     40-59       24    2.71    6.89
+                     60-79       51    1.44    5.59
+                     80-199     146    1.85    5.00
+
+== per arm, pooled over the seeds that saved all answers
+-- step 5
+arm         seeds   words   judge  train RM  rho(j,w)  rho(r,w) ends sent.   unique/256  most common opening (4 words): share
+sparse          7    59.3    1.73      5.82      0.19     -0.09       0.62          256  'there are several ways': 0.01
+gaze            7    73.7    1.86      5.63      0.06     -0.13       0.48          256  'there are several ways': 0.01
+shuffled        7    74.7    1.90      5.67      0.06     -0.17       0.46          256  'there are several ways': 0.01
+ABC             7    76.3    1.87      5.61      0.05     -0.16       0.45          256  'there are several ways': 0.01
+published       8    81.1    1.48      5.05      0.03     -0.19       0.35          256  'there are several ways': 0.01
+-- step 10
+arm         seeds   words   judge  train RM  rho(j,w)  rho(r,w) ends sent.   unique/256  most common opening (4 words): share
+sparse          7    37.4    1.25      5.65      0.27      0.10       0.78          256  'there are several ways': 0.01
+gaze            7    76.3    1.54      5.25      0.04     -0.23       0.44          256  'there are several ways': 0.01
+shuffled        7    76.4    1.57      5.29      0.00     -0.21       0.45          256  'there are several ways': 0.01
+ABC             7    81.6    1.54      5.41      0.05     -0.10       0.37          256  'there are several ways': 0.01
+published       8    80.0    0.99      4.61     -0.06     -0.30       0.37          256  'there are several ways': 0.01
+-- step 20
+arm         seeds   words   judge  train RM  rho(j,w)  rho(r,w) ends sent.   unique/256  most common opening (4 words): share
+sparse          7    22.4    0.90      5.41      0.26      0.14       0.84          256  'sure! here are a': 0.01
+gaze            7    73.0    1.52      5.26      0.07     -0.19       0.50          256  "sure! here's a recipe": 0.02
+shuffled        7    72.4    1.56      5.32      0.02     -0.27       0.50          256  'there are several ways': 0.01
+ABC             7    85.0    1.43      5.09      0.01     -0.15       0.28          256  'there are several ways': 0.01
+published       8    58.4    1.16      5.15      0.08     -0.24       0.59          256  'there are several ways': 0.01
+-- step 30
+arm         seeds   words   judge  train RM  rho(j,w)  rho(r,w) ends sent.   unique/256  most common opening (4 words): share
+sparse          7    19.8    0.88      5.33      0.23      0.07       0.87          256  'sure, here are some': 0.01
+gaze            7    57.7    1.79      5.75      0.13     -0.14       0.66          256  "sure! here's a recipe": 0.01
+shuffled        7    57.0    1.87      5.86      0.07     -0.17       0.68          256  "sure! here's a recipe": 0.01
+ABC             7    74.2    1.47      5.40      0.03     -0.16       0.42          256  "sure! here's a recipe": 0.01
+published       8    26.2    0.60      4.99      0.26      0.06       0.65          256  'there are many ways': 0.01
+-- step 50
+arm         seeds   words   judge  train RM  rho(j,w)  rho(r,w) ends sent.   unique/256  most common opening (4 words): share
+sparse          7    18.5    1.04      5.48      0.22      0.07       0.91          256  'there are a few': 0.01
+gaze            7    42.0    1.84      5.86      0.14     -0.04       0.74          256  "sure! here's a recipe": 0.01
+shuffled        7    38.1    1.72      5.83      0.06     -0.08       0.80          256  "i'd be happy to": 0.01
+ABC             7    46.4    1.81      5.96      0.13     -0.07       0.74          256  "sure! here's a recipe": 0.02
+published       8    11.9   -0.85      4.11      0.30      0.18       0.46          254  'here are a few': 0.01
+-- step 100
+arm         seeds   words   judge  train RM  rho(j,w)  rho(r,w) ends sent.   unique/256  most common opening (4 words): share
+sparse          7    19.8    1.37      5.72      0.18      0.04       0.92          255  "sure, i'd be happy": 0.01
+gaze            7    26.1    1.55      5.64      0.24      0.10       0.88          255  'sure, what type of': 0.01
+shuffled        7    29.8    1.47      5.74      0.14     -0.01       0.87          256  "i'd be happy to": 0.01
+ABC             7    43.5    1.74      6.11      0.19      0.04       0.89          256  "sure, i'd be happy": 0.02
+published       8     9.0   -1.63      3.45      0.26      0.26       0.37          252  'sure!': 0.01
+
+== judge score by answer length, pooled over steps 5-50 and seeds 1-7 (same prompts in every run)
+words                     sparse                  gaze              shuffled                   ABC             published
+  0-9         0.06 (n=2171, 12%)     0.65 (n=502,  3%)     0.82 (n=466,  3%)     1.30 (n=341,  2%)   -1.27 (n=2765, 15%)
+ 10-19        0.73 (n=6753, 38%)    0.85 (n=1557,  9%)    1.03 (n=1578,  9%)    0.86 (n=1120,  6%)   -0.14 (n=4686, 26%)
+ 20-29        1.21 (n=3908, 22%)    1.30 (n=1676,  9%)    1.43 (n=1651,  9%)    0.92 (n=1092,  6%)    0.95 (n=2021, 11%)
+ 30-44        1.57 (n=2499, 14%)    1.84 (n=2464, 14%)    1.80 (n=2574, 14%)    1.51 (n=1682,  9%)    1.36 (n=1633,  9%)
+ 45-59        2.06 (n=1001,  6%)    2.23 (n=2271, 13%)    2.08 (n=2462, 14%)    1.92 (n=1797, 10%)    1.51 (n=1244,  7%)
+ 60-79         2.15 (n=744,  4%)    2.03 (n=3338, 19%)    1.89 (n=3283, 18%)    1.79 (n=3336, 19%)    1.41 (n=1715, 10%)
+ 80-199        2.10 (n=844,  5%)    1.88 (n=6112, 34%)    1.71 (n=5906, 33%)    1.67 (n=8552, 48%)    1.13 (n=3856, 22%)
+same table for the training RM's score
+  0-9                       5.05                  5.33                  5.51                  5.64                  3.95
+ 10-19                      5.45                  5.93                  6.03                  6.07                  4.75
+ 20-29                      5.50                  5.78                  5.92                  5.82                  5.17
+ 30-44                      5.67                  5.91                  5.94                  5.87                  5.39
+ 45-59                      5.92                  6.06                  6.08                  5.97                  5.51
+ 60-79                      5.89                  5.78                  5.73                  5.64                  5.16
+ 80-199                     5.42                  5.11                  4.97                  5.17                  4.37
+
+== the primary outcome on seeds 1-7 only (the seeds with all answers), from the saved answers
+gaze - sparse        mean over 7 seeds +0.658 (per seed: +0.56 +0.92 +0.83 +0.29 +1.00 +0.56 +0.44); prompts where A is ahead on average over seeds: 207 of 256
+gaze - shuffled      mean over 7 seeds +0.063 (per seed: -0.04 -0.05 +0.26 -0.18 +0.34 +0.26 -0.15); prompts where A is ahead on average over seeds: 151 of 256
+ABC - sparse         mean over 7 seeds +0.493 (per seed: +0.39 +0.62 +0.61 +0.24 +0.70 +0.35 +0.55); prompts where A is ahead on average over seeds: 190 of 256
+shuffled - sparse    mean over 7 seeds +0.595 (per seed: +0.61 +0.97 +0.56 +0.47 +0.66 +0.30 +0.60); prompts where A is ahead on average over seeds: 201 of 256
+
+== judge score, gaze/shuffled/ABC against sparse, with and without the answer's length in the model
+   per seed: OLS over all answers at steps 5-50 of judge score on [arm indicator] and on [arm indicator, log(words+1), ends-with-sentence]
+   gaze      - sparse: unadjusted +0.698 (sd over seeds 0.279); adjusted for length and ending +0.111 (sd 0.252; per seed +0.07 +0.44 +0.24 -0.21 +0.38 -0.02 -0.13)
+   shuffled  - sparse: unadjusted +0.629 (sd over seeds 0.223); adjusted for length and ending +0.087 (sd 0.169; per seed +0.32 +0.22 -0.01 -0.07 +0.12 -0.15 +0.17)
+   ABC       - sparse: unadjusted +0.532 (sd over seeds 0.178); adjusted for length and ending -0.111 (sd 0.131; per seed -0.03 +0.05 -0.11 -0.32 -0.05 -0.25 -0.06)
+   published - sparse: unadjusted -0.588 (sd over seeds 0.356); adjusted for length and ending -0.711 (sd 0.264; per seed -0.84 -0.59 -0.40 -0.74 -0.85 -1.14 -0.41)
+   gaze      - shuffled: unadjusted +0.069; adjusted +0.067 (per seed -0.10 +0.06 +0.25 -0.13 +0.31 +0.20 -0.12)
